@@ -11,6 +11,8 @@ const favoritesToggle = $('#open-favorites');
 const search = $('#search');
 const sort = $('#sort');
 const bag = $('#open-cart');
+const more = $('#more-products');
+const pageSize = 24;
 const cartKey = 'na-svoiemu:cart';
 const favoriteKey = 'na-svoiemu:favorites';
 const heart = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.7a5.4 5.4 0 0 0-7.6 0L12 5.9l-1.2-1.2a5.4 5.4 0 0 0-7.6 7.6L12 21l8.8-8.7a5.4 5.4 0 0 0 0-7.6Z"/></svg>';
@@ -21,6 +23,7 @@ let onlyFavorites = false;
 let cart = new Map();
 let favorites = new Set();
 let toastTimer;
+let visibleLimit = pageSize;
 
 function storage(key) {
   try { return JSON.parse(localStorage.getItem(key)); } catch { return null; }
@@ -43,19 +46,22 @@ function showFilters() {
   filters.innerHTML = categories.map(category => `<button class="filter" data-category="${escape(category)}" aria-pressed="${activeCategory === category}">${escape(category || 'Уся добірка')}</button>`).join('');
 }
 
-function renderCatalog() {
+function renderCatalog(reset = true) {
+  if (reset) visibleLimit = pageSize;
   const query = search.value.trim().toLocaleLowerCase('uk');
   const visible = catalog.filter(product => {
-    const text = `${product.name} ${product.category} ${product.detail}`.toLocaleLowerCase('uk');
+    const text = `${product.name} ${product.category} ${product.id}`.toLocaleLowerCase('uk');
     return (!activeCategory || product.category === activeCategory) && (!onlyFavorites || favorites.has(product.id)) && query.split(/\s+/).every(word => text.includes(word));
   });
   if (sort.value !== 'default') visible.sort((a, b) => sort.value === 'asc' ? a.price - b.price : b.price - a.price);
-  status.textContent = visible.length ? `${onlyFavorites ? 'Обране · ' : ''}Знайдено: ${visible.length}` : (onlyFavorites ? 'У цій добірці немає обраних речей.' : 'За цим запитом нічого не знайдено.');
-  grid.innerHTML = visible.map(product => {
+  const shown = visible.slice(0, visibleLimit);
+  more.hidden = shown.length === visible.length;
+  status.textContent = visible.length ? `${onlyFavorites ? 'Обране · ' : ''}Показано ${shown.length} з ${visible.length}` : (onlyFavorites ? 'У цій добірці немає обраних речей.' : 'За цим запитом нічого не знайдено.');
+  grid.innerHTML = shown.map(product => {
     const { id, image, price } = product;
     const name = escape(product.name);
     return `<article class="product">
-      <button class="product-image" data-detail="${id}" aria-label="Переглянути ${name}"><img src="/assets/${image}.webp" alt="${name}" loading="lazy" width="414" height="414"></button>
+      <button class="product-image" data-detail="${id}" aria-label="Переглянути ${name}"><img src="${escape(image)}" alt="${name}" loading="lazy" width="414" height="414"></button>
       <button class="icon-btn heart" data-favorite="${id}" aria-label="Обране: ${name}" aria-pressed="${favorites.has(id)}">${heart}</button>
       <div class="product-info"><p class="product-category">${escape(product.category)}</p><h3><button class="product-name" data-detail="${id}">${name}</button></h3>
       <div class="product-bottom"><span class="price">${money(price)}</span><button class="plus" data-add="${id}" aria-label="До кошика: ${name}">+</button></div></div>
@@ -67,9 +73,9 @@ function showDetail(id) {
   const product = products.get(id);
   if (!product) return;
   const name = escape(product.name);
-  $('#product-detail').innerHTML = `<div class="detail-grid"><img src="/assets/${product.image}.webp" alt="${name}" width="414" height="414">
-    <div class="detail-copy"><p class="product-category">${escape(product.category)}</p><h2 id="detail-title">${name}</h2><p>${escape(product.detail)}</p>
-    <p class="price">${money(product.price)}</p><p class="muted">Ілюстративне зображення</p><div class="detail-actions">
+  $('#product-detail').innerHTML = `<div class="detail-grid"><img src="${escape(product.image)}" alt="${name}" width="414" height="414">
+    <div class="detail-copy"><p class="product-category">${escape(product.category)} · Артикул ${id}</p><h2 id="detail-title">${name}</h2>
+    <p class="price">${money(product.price)}</p><a class="muted" href="${escape(product.source)}" target="_blank" rel="noopener noreferrer">Джерело ілюстрації</a><div class="detail-actions">
       <button class="button primary" data-add="${id}">До кошика</button>
       <button class="icon-btn" data-favorite="${id}" aria-label="Обране: ${name}" aria-pressed="${favorites.has(id)}">${heart}</button>
     </div></div></div>`;
@@ -98,7 +104,7 @@ function renderCart() {
   }
   const total = items.reduce((sum, item) => sum + item.price * item.quantity, 0);
   content.innerHTML = items.map(({ id, image, name, quantity, price }) => `<div class="cart-row">
-    <img src="/assets/${image}.webp" alt="" width="64" height="64"><div><h3>${escape(name)}</h3><div class="quantity">
+    <img src="${escape(image)}" alt="" width="64" height="64"><div><h3>${escape(name)}</h3><div class="quantity">
       <button data-change="${id}" data-amount="-1" aria-label="Зменшити кількість: ${escape(name)}">−</button><span>${quantity}</span>
       <button data-change="${id}" data-amount="1" aria-label="Збільшити кількість: ${escape(name)}" ${quantity === 10 ? 'disabled' : ''}>+</button>
       <button class="remove" data-change="${id}" data-amount="0" aria-label="Видалити: ${escape(name)}">×</button></div></div>
@@ -128,6 +134,20 @@ favoritesToggle.addEventListener('click', () => {
 bag.addEventListener('click', () => cartDialog.showModal());
 search.addEventListener('input', renderCatalog);
 sort.addEventListener('change', renderCatalog);
+more.addEventListener('click', () => {
+  const firstNew = visibleLimit;
+  visibleLimit += pageSize;
+  renderCatalog(false);
+  grid.children[firstNew]?.querySelector('[data-detail]').focus();
+});
+
+document.addEventListener('error', event => {
+  const image = event.target;
+  if (image instanceof HTMLImageElement && image.src.startsWith('https://') && !image.src.startsWith(location.origin + '/')) {
+    image.src = '/assets/mark.webp';
+    image.classList.add('image-unavailable');
+  }
+}, true);
 
 document.addEventListener('click', event => {
   const button = event.target.closest('button');
@@ -195,6 +215,7 @@ try {
   if (Array.isArray(previousFavorites)) favorites = new Set(previousFavorites.filter(id => products.has(id)));
   showFilters();
   renderCatalog();
+  showDetail(new URLSearchParams(location.search).get('product'));
 } catch {
   status.textContent = 'Не вдалося завантажити добірку. Оновіть сторінку.';
 }

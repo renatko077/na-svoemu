@@ -1,5 +1,5 @@
 import { createServer } from 'node:http';
-import { createHash, createHmac, randomBytes, timingSafeEqual } from 'node:crypto';
+import { createDecipheriv, createHash, createHmac, randomBytes, timingSafeEqual } from 'node:crypto';
 import { mkdirSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -8,9 +8,11 @@ import { DatabaseSync } from 'node:sqlite';
 const root = fileURLToPath(new URL('.', import.meta.url));
 const catalog = JSON.parse(readFileSync(join(root, 'data/catalog.json'), 'utf8'));
 const products = new Map(catalog.map(product => [product.id, product]));
+const imageSources = [...new Set(catalog.map(product => new URL(product.image).origin))];
 const dataDir = process.env.DATA_DIR || process.env.RAILWAY_VOLUME_MOUNT_PATH || join(root, 'runtime');
 const password = process.env.ADMIN_PASSWORD || '';
 const paymentCard = (process.env.PAYMENT_CARD || '').replace(/[ -]/g, '');
+const statementKey = process.env.STATEMENT_KEY || '';
 const configuredCard = /^\d{16}$/.test(paymentCard) ? paymentCard.match(/.{4}/g).join(' ') : null;
 const states = ['new', 'approved', 'paid', 'cancelled'];
 mkdirSync(dataDir, { recursive: true });
@@ -20,6 +22,9 @@ db.exec(`PRAGMA journal_mode = WAL;
     id TEXT PRIMARY KEY, receipt TEXT UNIQUE NOT NULL, created TEXT NOT NULL,
     customer TEXT NOT NULL, items TEXT NOT NULL, total INTEGER NOT NULL,
     status TEXT NOT NULL DEFAULT 'new'
+  );
+  CREATE TABLE IF NOT EXISTS statement_links (
+    transaction_id TEXT PRIMARY KEY, product_ids TEXT NOT NULL, evidence TEXT NOT NULL
   );`);
 
 const mediaTypes = { html: 'text/html; charset=utf-8', js: 'text/javascript; charset=utf-8', css: 'text/css; charset=utf-8', webp: 'image/webp', woff2: 'font/woff2' };
@@ -105,6 +110,65 @@ function receiptHash(token) {
   return createHash('sha256').update(token).digest('hex');
 }
 
+function readStatement() {
+  let bytes;
+  try {
+    bytes = readFileSync(join(dataDir, 'statement.enc'));
+  } catch (error) {
+    if (error.code === 'ENOENT') return null;
+    throw error;
+  }
+  if (!/^[\da-f]{64}$/i.test(statementKey) || bytes.subarray(0, 4).toString() !== 'NS01') {
+    throw invalid('Не вдалося відкрити імпортовану виписку.', 503);
+  }
+  const decipher = createDecipheriv('aes-256-gcm', Buffer.from(statementKey, 'hex'), bytes.subarray(4, 16));
+  decipher.setAuthTag(bytes.subarray(16, 32));
+  return JSON.parse(Buffer.concat([decipher.update(bytes.subarray(32)), decipher.final()]).toString('utf8'));
+}
+
+function statementView() {
+  const statement = readStatement();
+  if (!statement) return { statement: null };
+  const links = new Map(db.prepare('SELECT transaction_id, product_ids, evidence FROM statement_links').all()
+    .map(row => [row.transaction_id, { products: JSON.parse(row.product_ids), evidence: row.evidence }]));
+  const transactions = statement.transactions.map(transaction => {
+    const candidates = transaction.eligible ? catalog.filter(product => {
+      const { amountMinor } = transaction;
+      const { price, priceFrom, priceTo } = product;
+      const sourcePriceIsCurrent = price === Math.round((priceFrom + priceTo) / 2);
+      return amountMinor === price * 100 || (sourcePriceIsCurrent && amountMinor >= priceFrom * 100 && amountMinor <= priceTo * 100);
+    }).sort((a, b) => Math.abs(a.price * 100 - transaction.amountMinor) - Math.abs(b.price * 100 - transaction.amountMinor)) : [];
+    return {
+      ...transaction,
+      candidates: candidates.map(product => ({ id: product.id, exact: product.price * 100 === transaction.amountMinor })),
+      link: links.get(transaction.id) || null
+    };
+  });
+  return {
+    statement: { summary: statement.summary, transactions },
+    products: catalog.map(({ id, name, price }) => ({ id, name, price }))
+  };
+}
+
+async function updateStatementLink(req, res) {
+  const { id, productIds, evidence } = await body(req);
+  const transaction = typeof id === 'string' && readStatement()?.transactions.find(item => item.id === id);
+  if (!transaction || !transaction.eligible) throw invalid('Цю операцію не можна зіставити з товарами.', 404);
+  if (!Array.isArray(productIds) || productIds.length > 10 || new Set(productIds).size !== productIds.length || productIds.some(product => !products.has(product))) {
+    throw invalid('Виберіть до 10 різних товарів із каталогу.');
+  }
+  if (!productIds.length) {
+    db.prepare('DELETE FROM statement_links WHERE transaction_id = ?').run(id);
+    return json(res, 200, { link: null });
+  }
+  const note = typeof evidence === 'string' ? evidence.trim() : '';
+  if (note.length < 5 || note.length > 250) throw invalid('Укажіть джерело звірки, від 5 до 250 символів.');
+  db.prepare(`INSERT INTO statement_links (transaction_id, product_ids, evidence) VALUES (?, ?, ?)
+    ON CONFLICT(transaction_id) DO UPDATE SET product_ids = excluded.product_ids, evidence = excluded.evidence`)
+    .run(id, JSON.stringify(productIds), note);
+  return json(res, 200, { link: { products: productIds, evidence: note } });
+}
+
 async function createOrder(req, res) {
   if (limited(req, 'order', 8, 15 * 60_000)) throw invalid('Забагато заявок. Спробуйте трохи згодом.', 429);
   const data = await body(req);
@@ -144,6 +208,8 @@ async function admin(req, res, pathname) {
     res.setHeader('Set-Cookie', cookie(req, '', 0));
     return json(res, 200, { ok: true });
   }
+  if (pathname === '/api/admin/statement' && req.method === 'GET') return json(res, 200, statementView());
+  if (pathname === '/api/admin/statement' && req.method === 'PATCH') return await updateStatementLink(req, res);
   if (pathname === '/api/admin/orders' && req.method === 'GET') {
     const rows = db.prepare('SELECT id, created, customer, items, total, status FROM orders ORDER BY created DESC').all();
     return json(res, 200, rows.map(row => ({ ...row, customer: JSON.parse(row.customer), items: JSON.parse(row.items) })));
@@ -162,7 +228,8 @@ async function admin(req, res, pathname) {
 createServer(async (req, res) => {
   res.setHeader('X-Content-Type-Options', 'nosniff');
   res.setHeader('Referrer-Policy', 'no-referrer');
-  res.setHeader('Content-Security-Policy', "default-src 'self'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'");
+  const imagePolicy = req.url?.startsWith('/keruvannia') || req.url?.startsWith('/admin.html') ? '' : imageSources.join(' ');
+  res.setHeader('Content-Security-Policy', `default-src 'self'; img-src 'self' ${imagePolicy}; base-uri 'none'; frame-ancestors 'none'; form-action 'self'`);
   try {
     const { pathname } = new URL(req.url, 'http://localhost');
     const origin = req.headers.origin;

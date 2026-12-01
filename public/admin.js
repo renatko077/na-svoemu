@@ -1,9 +1,15 @@
 import { api, escape, money, statuses } from './common.js';
+import { clearStatement, loadStatement } from './statement.js';
 
 const login = document.querySelector('#login');
 const actions = document.querySelector('#admin-actions');
 const status = document.querySelector('#admin-status');
 const requests = document.querySelector('#requests');
+const views = document.querySelector('#admin-views');
+const orderButton = document.querySelector('#show-orders');
+const statementButton = document.querySelector('#show-statement');
+const statementPanel = document.querySelector('#statement-panel');
+let showingStatement = false;
 const time = new Intl.DateTimeFormat('uk-UA', { dateStyle: 'medium', timeStyle: 'short', timeZone: 'Europe/Kyiv' });
 
 function render(orders) {
@@ -26,16 +32,35 @@ async function load() {
     const orders = await api('/api/admin/orders');
     login.hidden = true;
     actions.hidden = false;
+    views.hidden = false;
     render(orders);
+    if (showingStatement) await loadStatement();
   } catch (error) {
     status.textContent = error.message;
     if (error.status === 401) {
+      showView(false);
       login.hidden = false;
       actions.hidden = true;
+      views.hidden = true;
+      statementPanel.hidden = true;
+      clearStatement();
       requests.replaceChildren();
     }
   }
 }
+
+function showView(statement) {
+  showingStatement = statement;
+  orderButton.setAttribute('aria-pressed', !statement);
+  statementButton.setAttribute('aria-pressed', statement);
+  requests.hidden = statement;
+  statementPanel.hidden = !statement;
+  status.hidden = statement;
+  if (statement) loadStatement();
+}
+
+orderButton.addEventListener('click', () => showView(false));
+statementButton.addEventListener('click', () => showView(true));
 
 login.addEventListener('submit', async event => {
   event.preventDefault();
@@ -71,6 +96,7 @@ requests.addEventListener('submit', async event => {
 document.querySelector('#reload').addEventListener('click', load);
 document.querySelector('#logout').addEventListener('click', async () => {
   try { await api('/api/admin/session', { method: 'DELETE' }); } catch (error) { status.textContent = error.message; }
+  showView(false);
   await load();
 });
 await load();

@@ -1,11 +1,1332 @@
 [
-  { "id": "svitlo", "name": "Лампа «Тиша»", "category": "Світло й декор", "price": 1490, "image": "svitlo", "detail": "Невеликий світильник із рельєфним плафоном для тумби, письмового столу чи полиці біля ліжка." },
-  { "id": "rano", "name": "Рушники «Ранок»", "category": "Текстиль", "price": 560, "image": "rano", "detail": "Три вафельні рушники в молочних і бузкових відтінках для кухні або ванної кімнати." },
-  { "id": "hvylia", "name": "Горнятко «Хвиля»", "category": "Кухня", "price": 390, "image": "hvylia", "detail": "Кобальтове керамічне горнятко з виразною круглою ручкою для ранкової кави." },
-  { "id": "nich", "name": "Кошик «Ніша»", "category": "Зберігання", "price": 680, "image": "nich", "detail": "М’який плетений кошик з ручками. У ньому зручно тримати рушники, дрібниці й усе, що хочеться прибрати з поверхні." },
-  { "id": "obhrys", "name": "Таця «Обрис»", "category": "Кухня", "price": 470, "image": "obhrys", "detail": "Овальна таця із заокругленими бортами для сервірування або для ключів у передпокої." },
-  { "id": "burshtyn", "name": "Склянка «Бурштин»", "category": "Кухня", "price": 280, "image": "burshtyn", "detail": "Низька рельєфна склянка теплого бурштинового кольору." },
-  { "id": "obriy", "name": "Ваза «Обрій»", "category": "Світло й декор", "price": 720, "image": "obriy", "detail": "Округла світла ваза з вузькою шийкою для гілок або кількох стебел." },
-  { "id": "smuha", "name": "Фартух «Смуга»", "category": "Текстиль", "price": 490, "image": "smuha", "detail": "Кухонний фартух у синьо-молочну смужку з довгими зав’язками." },
-  { "id": "kut", "name": "Тримач для книг «Кут»", "category": "Зберігання", "price": 430, "image": "kut", "detail": "Сталева підпірка кобальтового кольору для книг і журналів на відкритій полиці." }
+  {
+    "id": "1",
+    "name": "Набір силіконових кухонних лопаток (3 шт)",
+    "category": "Кухонне приладдя",
+    "price": 305,
+    "priceFrom": 300,
+    "priceTo": 310,
+    "image": "https://content1.rozetka.com.ua/goods/images/big/653962034.webp",
+    "source": "https://rozetka.com.ua/ua/578164210/p578164210/"
+  },
+  {
+    "id": "2",
+    "name": "Органайзер для кухонних губок та мила на раковину",
+    "category": "Зберігання й догляд",
+    "price": 315,
+    "priceFrom": 310,
+    "priceTo": 320,
+    "image": "https://content1.rozetka.com.ua/goods/images/big/589229173.webp",
+    "source": "https://rozetka.com.ua/ua/podstavki-derjateli-bez-brenda-148937453/p538838479/"
+  },
+  {
+    "id": "4",
+    "name": "Форма для випічки силіконова кругла",
+    "category": "Посуд для готування",
+    "price": 335,
+    "priceFrom": 330,
+    "priceTo": 340,
+    "image": "https://content1.rozetka.com.ua/goods/images/big/480997427.jpg",
+    "source": "https://rozetka.com.ua/ua/454600637/p454600637/"
+  },
+  {
+    "id": "5",
+    "name": "Кухонний електронний термометр для їжі",
+    "category": "Кухонне приладдя",
+    "price": 345,
+    "priceFrom": 340,
+    "priceTo": 350,
+    "image": "https://content2.rozetka.com.ua/goods/images/big/620447033.jpg",
+    "source": "https://rozetka.com.ua/ua/607875386/p607875386/"
+  },
+  {
+    "id": "7",
+    "name": "Кухонні ваги електронні до 5 кг",
+    "category": "Кухонне приладдя",
+    "price": 365,
+    "priceFrom": 360,
+    "priceTo": 370,
+    "image": "https://content2.rozetka.com.ua/goods/images/big/412858598.png",
+    "source": "https://bt.rozetka.com.ua/420024828/p420024828/"
+  },
+  {
+    "id": "8",
+    "name": "Силіконовий килимок для розгортання тіста",
+    "category": "Посуд для готування",
+    "price": 375,
+    "priceFrom": 370,
+    "priceTo": 380,
+    "image": "https://content2.rozetka.com.ua/goods/images/big/376409964.jpg",
+    "source": "https://rozetka.com.ua/ua/394130976/p394130976/"
+  },
+  {
+    "id": "9",
+    "name": "Механічний млин для перцю та солі",
+    "category": "Кухонне приладдя",
+    "price": 385,
+    "priceFrom": 380,
+    "priceTo": 390,
+    "image": "https://content2.rozetka.com.ua/goods/images/big/637878317.png",
+    "source": "https://rozetka.com.ua/ua/566835508/p566835508/"
+  },
+  {
+    "id": "10",
+    "name": "Набір пластикових контейнерів для продуктів (5 шт)",
+    "category": "Зберігання й догляд",
+    "price": 395,
+    "priceFrom": 390,
+    "priceTo": 400,
+    "image": "https://content.rozetka.com.ua/goods/images/big/656979965.jpg",
+    "source": "https://rozetka.com.ua/ua/583457635/p583457635/"
+  },
+  {
+    "id": "11",
+    "name": "Термокружка кухонна із заварником 450 мл",
+    "category": "Кава та чай",
+    "price": 405,
+    "priceFrom": 400,
+    "priceTo": 410,
+    "image": "https://content.rozetka.com.ua/goods/images/big/691256140.jpg",
+    "source": "https://rozetka.com.ua/602621170/p602621170/"
+  },
+  {
+    "id": "16",
+    "name": "Набір силіконових кришок для посуду (6 шт)",
+    "category": "Зберігання й догляд",
+    "price": 455,
+    "priceFrom": 450,
+    "priceTo": 460,
+    "image": "https://content1.rozetka.com.ua/goods/images/big/187658925.jpg",
+    "source": "https://rozetka.com.ua/ua/350338176/p350338176/"
+  },
+  {
+    "id": "17",
+    "name": "Автоматичний штопор для вина на батарейках",
+    "category": "Кухонне приладдя",
+    "price": 465,
+    "priceFrom": 460,
+    "priceTo": 470,
+    "image": "https://content2.rozetka.com.ua/goods/images/big/663541256.jpg",
+    "source": "https://rozetka.com.ua/ua/593647933/p593647933/"
+  },
+  {
+    "id": "18",
+    "name": "Форма для запікання з жароміцного скла 2 л",
+    "category": "Посуд для готування",
+    "price": 475,
+    "priceFrom": 470,
+    "priceTo": 480,
+    "image": "https://content1.rozetka.com.ua/goods/images/big/235749763.jpg",
+    "source": "https://rozetka.com.ua/ua/325071628/p325071628/"
+  },
+  {
+    "id": "19",
+    "name": "Магнітна планка для кухонних ножів 33 см",
+    "category": "Кухонне приладдя",
+    "price": 485,
+    "priceFrom": 480,
+    "priceTo": 490,
+    "image": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-lutztlh87rz9f8",
+    "source": "https://shopee.com.br/Barra-Magn%C3%A9tica-33cm-Parede-Faca-Utens%C3%ADlios-Organizador-Porta-Facas-Im%C3%A3-Faqueiro-Suporte-Cozinha-i.844779747.22197492177"
+  },
+  {
+    "id": "20",
+    "name": "Бамбукова дошка для нарізання з жолобком",
+    "category": "Кухонне приладдя",
+    "price": 495,
+    "priceFrom": 490,
+    "priceTo": 500,
+    "image": "https://content.rozetka.com.ua/goods/images/big/666895028.jpg",
+    "source": "https://rozetka.com.ua/598978399/p598978399/"
+  },
+  {
+    "id": "21",
+    "name": "Електричний чайник пластиковий 1.7 л",
+    "category": "Кава та чай",
+    "price": 505,
+    "priceFrom": 500,
+    "priceTo": 510,
+    "image": "https://www.adler.com.pl/dane/zdjecia/ad_1379b/1500_ad_1379b_13.jpg",
+    "source": "https://www.adler.com.pl/index.php/en/Main/Produkt/ad_1379b"
+  },
+  {
+    "id": "22",
+    "name": "Набір кухонних рушників з мікрофібри (6 шт)",
+    "category": "Зберігання й догляд",
+    "price": 515,
+    "priceFrom": 510,
+    "priceTo": 520,
+    "image": "https://content2.rozetka.com.ua/goods/images/big/676189684.jpg",
+    "source": "https://rozetka.com.ua/ua/611035742/p611035742/"
+  },
+  {
+    "id": "24",
+    "name": "Сушилка для посуду настільна двоярусна",
+    "category": "Зберігання й догляд",
+    "price": 535,
+    "priceFrom": 530,
+    "priceTo": 540,
+    "image": "https://content1.rozetka.com.ua/goods/images/big/645199831.jpg",
+    "source": "https://rozetka.com.ua/ua/570346261/p570346261/"
+  },
+  {
+    "id": "27",
+    "name": "Термос куховний зі сталевою колбою 0.8 л",
+    "category": "Кава та чай",
+    "price": 565,
+    "priceFrom": 560,
+    "priceTo": 570,
+    "image": "https://content1.rozetka.com.ua/goods/images/big/647448155.jpg",
+    "source": "https://rozetka.com.ua/ua/571262515/p571262515/"
+  },
+  {
+    "id": "29",
+    "name": "Френч-прес для кави та чаю 800 мл",
+    "category": "Кава та чай",
+    "price": 585,
+    "priceFrom": 580,
+    "priceTo": 590,
+    "image": "https://content1.rozetka.com.ua/goods/images/big/523666894.jpg",
+    "source": "https://rozetka.com.ua/ua/489063604/p489063604/"
+  },
+  {
+    "id": "30",
+    "name": "Набір скляних склянок з подвійними стінками 250 мл (2 шт)",
+    "category": "Сервірування",
+    "price": 595,
+    "priceFrom": 590,
+    "priceTo": 600,
+    "image": "https://content2.rozetka.com.ua/goods/images/big/632228912.jpg",
+    "source": "https://rozetka.com.ua/ua/chashki--bez-brenda-157597239/p564268527/"
+  },
+  {
+    "id": "31",
+    "name": "Електрична занурювальна кавоварка (турка)",
+    "category": "Кава та чай",
+    "price": 605,
+    "priceFrom": 600,
+    "priceTo": 610,
+    "image": "https://vicko.lhscdn.com/uploads/resources/38285/anoxeidoto-ilektriko-briki-500ml.800-w-normal.jpg?lm=be6b23f1fea03379258e6d8a38e0345f",
+    "source": "https://www.vicko.gr/el/proionta/ilektrika/syskeves-mageirikis/michanes-kafe-brikia/anoxeidoto-ilektriko-briki-500ml.800-w_144097/"
+  },
+  {
+    "id": "33",
+    "name": "Набір керамічних ножів (3 шт + підставка)",
+    "category": "Кухонне приладдя",
+    "price": 625,
+    "priceFrom": 620,
+    "priceTo": 630,
+    "image": "https://content2.rozetka.com.ua/goods/images/big/454121414.png",
+    "source": "https://rozetka.com.ua/ua/441988919/p441988919/"
+  },
+  {
+    "id": "34",
+    "name": "Ручний спінювач молока (капучинатор) акумуляторний",
+    "category": "Кава та чай",
+    "price": 635,
+    "priceFrom": 630,
+    "priceTo": 640,
+    "image": "https://content2.rozetka.com.ua/goods/images/big/640063452.jpg",
+    "source": "https://bt.rozetka.com.ua/ua/567967624/p567967624/"
+  },
+  {
+    "id": "37",
+    "name": "Набір антипригарних форм для випічки (3 шт)",
+    "category": "Посуд для готування",
+    "price": 665,
+    "priceFrom": 660,
+    "priceTo": 670,
+    "image": "https://content1.rozetka.com.ua/goods/images/big/122315941.jpg",
+    "source": "https://rozetka.com.ua/ua/303858033/p303858033/"
+  },
+  {
+    "id": "40",
+    "name": "Електричний тостер на 2 скибочки",
+    "category": "Техніка для кухні",
+    "price": 695,
+    "priceFrom": 690,
+    "priceTo": 700,
+    "image": "https://content1.rozetka.com.ua/goods/images/big/306950094.jpg",
+    "source": "https://bt.rozetka.com.ua/ua/363945825/p363945825/"
+  },
+  {
+    "id": "41",
+    "name": "Чайник зі скла з підсвічуванням 1.8 л",
+    "category": "Кава та чай",
+    "price": 705,
+    "priceFrom": 700,
+    "priceTo": 710,
+    "image": "https://wo.ua/upload/resize_cache/iblock/729/790_790_1/r81bmihtju8goa6ek2rr1fp0sdo51t4i.jpg",
+    "source": "https://wo.ua/ua/elektrochaynik-holmer-hks-2025.html"
+  },
+  {
+    "id": "43",
+    "name": "Набір керамічних тарілок (6 шт)",
+    "category": "Сервірування",
+    "price": 725,
+    "priceFrom": 720,
+    "priceTo": 730,
+    "image": "https://content2.rozetka.com.ua/goods/images/big/575352643.jpg",
+    "source": "https://rozetka.com.ua/ua/618888530/p618888530/"
+  },
+  {
+    "id": "45",
+    "name": "Органайзер під раковину висувний",
+    "category": "Зберігання й догляд",
+    "price": 745,
+    "priceFrom": 740,
+    "priceTo": 750,
+    "image": "https://content.rozetka.com.ua/goods/images/big/617496482.jpg",
+    "source": "https://rozetka.com.ua/ua/630283544/p630283544/"
+  },
+  {
+    "id": "46",
+    "name": "Гейзерна кавоварка алюмінієва на 6 чашок",
+    "category": "Кава та чай",
+    "price": 755,
+    "priceFrom": 750,
+    "priceTo": 760,
+    "image": "https://content1.rozetka.com.ua/goods/images/big/657120328.png",
+    "source": "https://rozetka.com.ua/ua/583593802/p583593802/"
+  },
+  {
+    "id": "47",
+    "name": "Електричний подрібнювач продуктів (чоппер) 0.6 л",
+    "category": "Техніка для кухні",
+    "price": 775,
+    "priceFrom": 770,
+    "priceTo": 780,
+    "image": "https://basket-15.wbbasket.ru/vol2235/part223568/223568852/images/big/1.webp",
+    "source": "https://www.wildberries.kg/catalog/223568852/detail.aspx"
+  },
+  {
+    "id": "50",
+    "name": "Сковорода з антипригарним покриттям 24 см",
+    "category": "Посуд для готування",
+    "price": 805,
+    "priceFrom": 800,
+    "priceTo": 810,
+    "image": "https://content2.rozetka.com.ua/goods/images/big/11503055.jpg",
+    "source": "https://rozetka.com.ua/ua/vitrinor_2108004/p29943703/"
+  },
+  {
+    "id": "51",
+    "name": "Кухонний занурювальний блендер 400 Вт",
+    "category": "Техніка для кухні",
+    "price": 815,
+    "priceFrom": 810,
+    "priceTo": 820,
+    "image": "https://www.kopiyochka.ua/media/catalog-images/I_IMG_PRD_128746.jpg",
+    "source": "https://www.kopiyochka.ua/catalog/blender-ruch-kitchen-pro-plast-hm-8036/"
+  },
+  {
+    "id": "52",
+    "name": "Набір емальованих каструль (2 шт)",
+    "category": "Посуд для готування",
+    "price": 825,
+    "priceFrom": 820,
+    "priceTo": 830,
+    "image": "https://content.rozetka.com.ua/goods/images/big/669624879.jpg",
+    "source": "https://rozetka.com.ua/ua/602463463/p602463463/"
+  },
+  {
+    "id": "55",
+    "name": "Акумуляторний кухонний міксер",
+    "category": "Техніка для кухні",
+    "price": 855,
+    "priceFrom": 850,
+    "priceTo": 860,
+    "image": "https://content.rozetka.com.ua/goods/images/big/530041807.jpg",
+    "source": "https://rozetka.com.ua/ua/406906476/p406906476/"
+  },
+  {
+    "id": "56",
+    "name": "Набір кришталевих келихів для вина (6 шт)",
+    "category": "Сервірування",
+    "price": 865,
+    "priceFrom": 860,
+    "priceTo": 870,
+    "image": "https://content.rozetka.com.ua/goods/images/big/382201246.jpg",
+    "source": "https://rozetka.com.ua/ua/405045753/p405045753/"
+  },
+  {
+    "id": "59",
+    "name": "Термопот / електричний термос-чайник 3 л",
+    "category": "Кава та чай",
+    "price": 895,
+    "priceFrom": 890,
+    "priceTo": 900,
+    "image": "https://content.rozetka.com.ua/goods/images/big/567155329.jpg",
+    "source": "https://bt.rozetka.com.ua/ua/524622104/p524622104/"
+  },
+  {
+    "id": "60",
+    "name": "Набір столових приборів з нержавіючої сталі (24 предмети)",
+    "category": "Сервірування",
+    "price": 905,
+    "priceFrom": 900,
+    "priceTo": 910,
+    "image": "https://content.rozetka.com.ua/goods/images/big/660365449.png",
+    "source": "https://rozetka.com.ua/ua/616124021/p616124021/"
+  },
+  {
+    "id": "61",
+    "name": "Електрична вафельниця для тонких вафель",
+    "category": "Техніка для кухні",
+    "price": 915,
+    "priceFrom": 910,
+    "priceTo": 920,
+    "image": "https://images.prom.ua/7123855784_w640_h640_vafelnitsya-1000w-z.jpg",
+    "source": "https://aveon.net.ua/ua/p2948743505-vafelnitsa-1000w-dvustoronnim.html"
+  },
+  {
+    "id": "62",
+    "name": "Каструля з нержавіючої сталі з скляною кришкою 3.5 л",
+    "category": "Посуд для готування",
+    "price": 925,
+    "priceFrom": 920,
+    "priceTo": 930,
+    "image": "https://content1.rozetka.com.ua/goods/images/big/685853655.jpg",
+    "source": "https://rozetka.com.ua/ua/623796752/p623796752/"
+  },
+  {
+    "id": "66",
+    "name": "Настільний блендер зі скляною чашею",
+    "category": "Техніка для кухні",
+    "price": 965,
+    "priceFrom": 960,
+    "priceTo": 970,
+    "image": "https://cdn.27.ua/sc--media--prod/default/84/0c/38/840c38cc-3cd7-49b2-9793-87a2006bc862.jpg",
+    "source": "https://epicentrk.ua/shop/mplc-blender-stacionarnij-zepline-sklana-casa-15-l-casa-podribnuvaca-dla-m-asa-12-l-2000w-zp-081d1-1ef4035f-6a85-63ba-b8a9-7fd72c3aca01.html"
+  },
+  {
+    "id": "68",
+    "name": "Електрична бутербродниця-сендвічниця 3-в-1",
+    "category": "Техніка для кухні",
+    "price": 985,
+    "priceFrom": 980,
+    "priceTo": 990,
+    "image": "https://cdn.27.ua/sc--media--prod/default/b6/04/e8/b604e8b3-879c-4af9-9638-7f5ba535dd76.jpg",
+    "source": "https://epicentrk.ua/ua/shop/mplc-mul-timejker-winningstar-3-v-1-st-9450-black-silver-1f11bc34-2924-6456-a21a-3d10164ea4e0.html"
+  },
+  {
+    "id": "71",
+    "name": "Електрична млинниця настільна",
+    "category": "Техніка для кухні",
+    "price": 1150,
+    "priceFrom": 1100,
+    "priceTo": 1200,
+    "image": "https://f.cdnmp.net/515828236/p/m/1/aparat-za-palacinke-r51323a-1200w-30cm-rosberg-4925~11261061.jpg",
+    "source": "https://www.volimsvojdom.rs/aparat-za-palacinke-r51323a-1200w-30cm-rosberg-4925"
+  },
+  {
+    "id": "72",
+    "name": "Набір кухонних каструль з антипригарним покриттям (3 шт)",
+    "category": "Посуд для готування",
+    "price": 1250,
+    "priceFrom": 1200,
+    "priceTo": 1300,
+    "image": "https://content2.rozetka.com.ua/goods/images/big/656645684.jpg",
+    "source": "https://rozetka.com.ua/ua/582824221/p582824221/"
+  },
+  {
+    "id": "73",
+    "name": "Кухонний комбайн компактний",
+    "category": "Техніка для кухні",
+    "price": 1350,
+    "priceFrom": 1300,
+    "priceTo": 1400,
+    "image": "https://cdn.comfy.ua/media/catalog/product/cache/5/image/600x/9df78eab33525d08d6e5fb8d27136e95/q/b/qb160138-foto-3.jpg",
+    "source": "https://comfy.ua/ua/planetarnyj-mikser-tefal-qb160138.html"
+  },
+  {
+    "id": "74",
+    "name": "Електрична м'ясорубка 1500 Вт",
+    "category": "Техніка для кухні",
+    "price": 1450,
+    "priceFrom": 1400,
+    "priceTo": 1500,
+    "image": "https://images.shafastatic.net/-506476119",
+    "source": "https://shafa.ua/electronics/pobutova/kukhnya/myasorubky/174375428-myasorubka-adler-ad-4808-1500-vt"
+  },
+  {
+    "id": "75",
+    "name": "Сковорода-гриль чавунна 28 см",
+    "category": "Посуд для готування",
+    "price": 1550,
+    "priceFrom": 1500,
+    "priceTo": 1600,
+    "image": "https://content2.rozetka.com.ua/goods/images/big/349112478.jpg",
+    "source": "https://rozetka.com.ua/ua/356961276/p356961276/"
+  },
+  {
+    "id": "79",
+    "name": "Настільна індукційна плита одноконфорочна",
+    "category": "Техніка для кухні",
+    "price": 1950,
+    "priceFrom": 1900,
+    "priceTo": 2000,
+    "image": "https://content.rozetka.com.ua/goods/images/big/513754136.jpg",
+    "source": "https://bt.rozetka.com.ua/ua/480262949/p480262949/"
+  },
+  {
+    "id": "81",
+    "name": "Електричний гриль притискний 2000 Вт",
+    "category": "Техніка для кухні",
+    "price": 2150,
+    "priceFrom": 2100,
+    "priceTo": 2200,
+    "image": "https://www.brayer.ru/upload/iblock/4e3/ld31bqv3xankrny0jvgk7bfr2nvfheji.jpg",
+    "source": "https://www.brayer.ru/catalog/grili/elektricheskiy-gril-press-brayer-br2008/"
+  },
+  {
+    "id": "83",
+    "name": "Сушарка для овочів та фруктів (дегідратор) 5 секцій",
+    "category": "Техніка для кухні",
+    "price": 2350,
+    "priceFrom": 2300,
+    "priceTo": 2400,
+    "image": "https://images.prom.ua/6983941761_w640_h640_sushilka-dlya-ovoschej.jpg",
+    "source": "https://online-marketlviv.com.ua/p2853830808-sushilka-dlya-ovoschej.html"
+  },
+  {
+    "id": "85",
+    "name": "Занурювальний блендер 1000 Вт із насадками",
+    "category": "Техніка для кухні",
+    "price": 2550,
+    "priceFrom": 2500,
+    "priceTo": 2600,
+    "image": "https://avatars.mds.yandex.net/get-mpic/12461896/2a000001905158d46d5244c662789d36fea9/orig",
+    "source": "https://market.yandex.uz/card/ruchnoy-blender-bq-hb522ps-cherno-serebristyy/103140572808"
+  },
+  {
+    "id": "86",
+    "name": "Мультиварка-скороварка 5 л",
+    "category": "Техніка для кухні",
+    "price": 2650,
+    "priceFrom": 2600,
+    "priceTo": 2700,
+    "image": "https://content1.rozetka.com.ua/goods/images/big/163597824.jpg",
+    "source": "https://bt.rozetka.com.ua/ua/281959478/p281959478/"
+  },
+  {
+    "id": "87",
+    "name": "Мікрохвильова піч соло 20 л",
+    "category": "Техніка для кухні",
+    "price": 2750,
+    "priceFrom": 2700,
+    "priceTo": 2800,
+    "image": "https://cdn.comfy.ua/media/catalog/product/cache/5/image/600x/9df78eab33525d08d6e5fb8d27136e95/1/3/131176-2-1-jpg-9-1200x800_1_.jpg",
+    "source": "https://comfy.ua/ua/mikrovolnovaja-pech-svch-grunhelm-20mx730-b.html"
+  },
+  {
+    "id": "89",
+    "name": "Хлібопічка автоматична з 12 програмами",
+    "category": "Техніка для кухні",
+    "price": 2950,
+    "priceFrom": 2900,
+    "priceTo": 3000,
+    "image": "https://b.428.ua/img/2415037/3000/2000/hlebopech_gorenje_bm1210bk_-_utsenka_200626~2500~1995.jpg",
+    "source": "https://elmir.ua/breadmaker/bakery_gorenje_bm1210bk_-_markdown_200626.html"
+  },
+  {
+    "id": "90",
+    "name": "Набір якісних кухонних ножів на підставці (6 предметів)",
+    "category": "Кухонне приладдя",
+    "price": 3050,
+    "priceFrom": 3000,
+    "priceTo": 3100,
+    "image": "https://content2.rozetka.com.ua/goods/images/big/419941209.jpg",
+    "source": "https://rozetka.com.ua/ua/424402056/p424402056/"
+  },
+  {
+    "id": "92",
+    "name": "Аерогриль (мультипечі) мультифункціональна 4 л",
+    "category": "Техніка для кухні",
+    "price": 3250,
+    "priceFrom": 3200,
+    "priceTo": 3300,
+    "image": "https://cdn.27.ua/original/e0/2f/9363503_11.jpeg",
+    "source": "https://epicentrk.ua/ua/shop/multypich-rotex-rom420-l-multifry.html"
+  },
+  {
+    "id": "94",
+    "name": "Кухонний комбайн 3-в-1 з м'ясорубкою та блендером",
+    "category": "Техніка для кухні",
+    "price": 3450,
+    "priceFrom": 3400,
+    "priceTo": 3500,
+    "image": "https://content.rozetka.com.ua/goods/images/big/558337523.jpg",
+    "source": "https://bt.rozetka.com.ua/ua/517455069/p517455069/"
+  },
+  {
+    "id": "96",
+    "name": "Рожкова кавоварка еспресо 15 бар",
+    "category": "Кава та чай",
+    "price": 3650,
+    "priceFrom": 3600,
+    "priceTo": 3700,
+    "image": "https://icf.listex.info/med/50169393-d497-fa1d-97c0-94b125f5cc7e.jpg",
+    "source": "https://listex.info/product/espreso-kavovarka-gec15-850vt15-bar-obem-1l-grunhelm-ua-6902018000154"
+  },
+  {
+    "id": "97",
+    "name": "Електрична настільна піч (духовка) 45 л",
+    "category": "Техніка для кухні",
+    "price": 3750,
+    "priceFrom": 3700,
+    "priceTo": 3800,
+    "image": "https://content2.rozetka.com.ua/goods/images/big/33465486.jpg",
+    "source": "https://bt.rozetka.com.ua/ua/360549696/p360549696/"
+  },
+  {
+    "id": "98",
+    "name": "Набір столового посуду на 6 осіб (24 предмети)",
+    "category": "Сервірування",
+    "price": 3850,
+    "priceFrom": 3800,
+    "priceTo": 3900,
+    "image": "https://content2.rozetka.com.ua/goods/images/big/623382591.jpg",
+    "source": "https://rozetka.com.ua/ua/631865753/p631865753/"
+  },
+  {
+    "id": "101",
+    "name": "Планетарний міксер з чашею 5 л",
+    "category": "Техніка для кухні",
+    "price": 4150,
+    "priceFrom": 4100,
+    "priceTo": 4200,
+    "image": "https://content.rozetka.com.ua/goods/images/big/557815164.jpg",
+    "source": "https://rozetka.com.ua/ua/517048139/p517048139/"
+  },
+  {
+    "id": "103",
+    "name": "Посудомийна машина настільна компактна",
+    "category": "Техніка для кухні",
+    "price": 4350,
+    "priceFrom": 4300,
+    "priceTo": 4400,
+    "image": "https://cdn.idealo.com/folder/Product/202212/0/202212060/s1_produktbild_max/kitchen-move-wqp4-6204.jpg",
+    "source": "https://www.idealo.de/preisvergleich/OffersOfProduct/202212060_-wqp4-6204-kitchen-move.html"
+  },
+  {
+    "id": "104",
+    "name": "Індукційна варильна поверхня 2 конфорки",
+    "category": "Техніка для кухні",
+    "price": 4450,
+    "priceFrom": 4400,
+    "priceTo": 4500,
+    "image": "https://resizer.mail.ru/p/3be5e0c1-576d-5c2d-87d9-335599ec2f1c/AQA5U3x_vzHJbr8C0pLDULLyDzujRbWANLOT5T1AahcabBIp-_-kLZKNLLfu9Y3PBmhCwEFMx5DrY8zMxSVF2VUVEfc.png",
+    "source": "https://bestproducts.mail.ru/products/27973-dexp-eh-i2mb-b-induktsionnaia-varochnaia-poverkhnost/"
+  },
+  {
+    "id": "105",
+    "name": "Аерофритюрниця подвійна з 2 чашами",
+    "category": "Техніка для кухні",
+    "price": 4550,
+    "priceFrom": 4500,
+    "priceTo": 4600,
+    "image": "https://resources.cdn-kaspi.kz/img/m/p/p89/p7e/64422957.jpeg?format=gallery-large",
+    "source": "https://kaspi.kz/shop/p/sprx-10-l-5-5-chernyi-seryi-145542115/"
+  },
+  {
+    "id": "108",
+    "name": "Набір посуду з високоякісної сталі (12 предметів)",
+    "category": "Посуд для готування",
+    "price": 4850,
+    "priceFrom": 4800,
+    "priceTo": 4900,
+    "image": "https://gruppi.hu/i/images/gruppi/product/75610/660x396xzc/1773929730_39551.jpg",
+    "source": "https://gruppi.hu/ajanlat/bachmayer-12-r--acel-edenykeszlet"
+  },
+  {
+    "id": "111",
+    "name": "Мікрохвильова піч з грилем та конвекцією",
+    "category": "Техніка для кухні",
+    "price": 5300,
+    "priceFrom": 5200,
+    "priceTo": 5400,
+    "image": "https://img.mvideo.ru/Big/20086714bb.jpg",
+    "source": "https://www.mvideo.ru/products/multipech-mikrovolnovaya-pech-s-konvekciei-i-grilem-samsung-mc28h5013ak-20086714"
+  },
+  {
+    "id": "112",
+    "name": "М'ясорубка електрична професійна 2200 Вт",
+    "category": "Техніка для кухні",
+    "price": 5500,
+    "priceFrom": 5400,
+    "priceTo": 5600,
+    "image": "https://toolsonline.bg/image/cache/catalog/NEW%202023-2/profesionalna-elektricheska-mesomelachka-meat-grinder-2200w-tk-mk-22-stahlmayer-500x500w.jpg",
+    "source": "https://toolsonline.bg/profesionalna-elektricheska-mesomelachka-meat-grinder-2200w-tk-mk-22-stahlmayer"
+  },
+  {
+    "id": "113",
+    "name": "Занурювальний блендерний набір преміум",
+    "category": "Техніка для кухні",
+    "price": 5700,
+    "priceFrom": 5600,
+    "priceTo": 5800,
+    "image": "https://imgproxy.kuper.ru/imgproxy/size-500-500/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4NTMwODQ0L29yaWdpbmFsLzEvMjAyNi0wMy0wMyUyMDEwJTNBMzMlM0EwMi4wNDAzMzYlMkIwMCUzQTAwLzQ4NTMwODQ0XzEuanBn.jpg",
+    "source": "https://kuper.ru/magnit_gmexp/blendernyy-nabor-royal-kuchen-yyz121760-1000vt"
+  },
+  {
+    "id": "116",
+    "name": "Мультипіч-аерогриль великого об'єму",
+    "category": "Техніка для кухні",
+    "price": 6300,
+    "priceFrom": 6200,
+    "priceTo": 6400,
+    "image": "https://cdn.27.ua/original/2a/eb/9120491_9.jpeg",
+    "source": "https://epicentrk.ua/ua/shop/multypich-philips-hd9285-00-xxl.html"
+  },
+  {
+    "id": "119",
+    "name": "Кухонна витяжка похила скляна 60 см",
+    "category": "Техніка для кухні",
+    "price": 6900,
+    "priceFrom": 6800,
+    "priceTo": 7000,
+    "image": "https://neamazon.ru/d/eagle-60-black-1.jpg",
+    "source": "https://neamazon.ru/kaminnaya-vytyazhka-maunfeld-eagle-60-chernoe-steklo"
+  },
+  {
+    "id": "120",
+    "name": "Планетарний тестоміс з металевим корпусом",
+    "category": "Техніка для кухні",
+    "price": 7100,
+    "priceFrom": 7000,
+    "priceTo": 7200,
+    "image": "https://content1.rozetka.com.ua/goods/images/big/685233093.jpg",
+    "source": "https://bt.rozetka.com.ua/ua/622651910/p622651910/"
+  },
+  {
+    "id": "122",
+    "name": "Газова варильна поверхня \"газ на склі\"",
+    "category": "Техніка для кухні",
+    "price": 7500,
+    "priceFrom": 7400,
+    "priceTo": 7600,
+    "image": "https://tehnohata.ua/frontend/web/uploads/items/128_128_1511898440electrolux-gpe363rbk.png",
+    "source": "https://tehnohata.ua/electrolux_gpe363rbk"
+  },
+  {
+    "id": "123",
+    "name": "Вбудована мікрохвильова піч",
+    "category": "Техніка для кухні",
+    "price": 7700,
+    "priceFrom": 7600,
+    "priceTo": 7800,
+    "image": "https://cdnbase.comfy.ua/media/catalog/product/u/a/ua-mq7000a-ms20a7013ab-ua-457904591.jpg",
+    "source": "https://comfy.ua/ua/microwave-oven/vid_svch__vstraivaemaja/"
+  },
+  {
+    "id": "124",
+    "name": "Морозильна камера вертикальна 100 л",
+    "category": "Техніка для кухні",
+    "price": 7900,
+    "priceFrom": 7800,
+    "priceTo": 8000,
+    "image": "https://www.home-max.bg/static/media/ups/cached/a5897093283aaf9f4200eb75315e2dfac4490203.jpg",
+    "source": "https://www.home-max.bg/vertikalen-frizer-elite-ff-0599-100l/"
+  },
+  {
+    "id": "127",
+    "name": "Кавомашина автоматична з ротаційним жорном",
+    "category": "Кава та чай",
+    "price": 8500,
+    "priceFrom": 8400,
+    "priceTo": 8600,
+    "image": "https://content1.rozetka.com.ua/goods/images/big/665386276.png",
+    "source": "https://bt.rozetka.com.ua/ua/596223214/p596223214/"
+  },
+  {
+    "id": "129",
+    "name": "Індукційна варильна поверхня 4 конфорки",
+    "category": "Техніка для кухні",
+    "price": 8900,
+    "priceFrom": 8800,
+    "priceTo": 9000,
+    "image": "https://www.maxidom.ru/upload/iblock/152/15202c5cae3e1a1b6496e59517f76a3f.jpg",
+    "source": "https://www.maxidom.ru/catalog/varochnye-poverhnosti-induktsionnye/"
+  },
+  {
+    "id": "130",
+    "name": "Вбудована духова шафа електрична",
+    "category": "Техніка для кухні",
+    "price": 9100,
+    "priceFrom": 9000,
+    "priceTo": 9200,
+    "image": "https://content1.rozetka.com.ua/goods/images/big/419522918.jpg",
+    "source": "https://bt.rozetka.com.ua/ua/perfelli-akut000004088/p424173294/"
+  },
+  {
+    "id": "133",
+    "name": "Холодильник двокамерний крапельний 250 л",
+    "category": "Техніка для кухні",
+    "price": 9700,
+    "priceFrom": 9600,
+    "priceTo": 9800,
+    "image": "https://content2.rozetka.com.ua/goods/images/big/623833575.jpg",
+    "source": "https://bt.rozetka.com.ua/ua/refrigerators-edler-155932152/p560082258/"
+  },
+  {
+    "id": "135",
+    "name": "Вбудована посудомийна машина 45 см",
+    "category": "Техніка для кухні",
+    "price": 10100,
+    "priceFrom": 10000,
+    "priceTo": 10200,
+    "image": "https://gressel.ru/upload/iblock/bac/bvn20d4j9sbjk7u7t4xsvgix0m9phqfb.jpg",
+    "source": "https://gressel.ru/catalog/vstraivaemye_posudomoyki/vstraivaemaya_posudomoechnaya_mashina_gressel_ubb535_45_sm/"
+  },
+  {
+    "id": "140",
+    "name": "Духова шафа з функцією приготування на пару",
+    "category": "Техніка для кухні",
+    "price": 11100,
+    "priceFrom": 11000,
+    "priceTo": 11200,
+    "image": "https://content2.rozetka.com.ua/goods/images/big/650809362.jpg",
+    "source": "https://bt.rozetka.com.ua/ua/ovens-interline-157583458/p564261819/"
+  },
+  {
+    "id": "141",
+    "name": "Морозильна скриня 300 л",
+    "category": "Техніка для кухні",
+    "price": 11300,
+    "priceFrom": 11200,
+    "priceTo": 11400,
+    "image": "https://content2.rozetka.com.ua/goods/images/big/611048750.jpg",
+    "source": "https://bt.rozetka.com.ua/ua/freezers-interlux-153509332/p553357989/"
+  },
+  {
+    "id": "142",
+    "name": "Вбудована посудомийна машина 60 см",
+    "category": "Техніка для кухні",
+    "price": 11500,
+    "priceFrom": 11400,
+    "priceTo": 11600,
+    "image": "https://wo.ua/upload/resize_cache/iblock/651/790_790_1/2qtz2zg3fv8vcppnmmzqpkekqtgrrllb.jpg",
+    "source": "https://wo.ua/posudomoechnaya-mashina-gorenje-vstraivaemaya-13kompl-a-60sm-aquastop-2-korziny-belaya.html"
+  },
+  {
+    "id": "143",
+    "name": "Холодильник No Frost двокамерний 300 л",
+    "category": "Техніка для кухні",
+    "price": 11700,
+    "priceFrom": 11600,
+    "priceTo": 11800,
+    "image": "https://avatars.mds.yandex.net/get-mpic/16973251/2a000001999ae4e3c4b5ee8a0238051cb6c2/orig",
+    "source": "https://market.yandex.ru/card/kholodilnik-kraft-kf-nf292x-dvukhkamernyy-300-l-dvukhdvernyy-no-frost-podsvetka-led-klass-a-nerzhaveyushchaya-stal/4643478089"
+  },
+  {
+    "id": "144",
+    "name": "Автоматична кавомашина з автоматичним капучинатором",
+    "category": "Кава та чай",
+    "price": 11900,
+    "priceFrom": 11800,
+    "priceTo": 12000,
+    "image": "https://budpostach.ua/image/cache/catalog/image/cache/catalog/easyphoto/11223/avtomatichna-kavomashina-gacm01-grunhelm-6-1200x1200.webp",
+    "source": "https://budpostach.ua/product/avtomatychna-kavomashyna-gacm01-grunhelm/"
+  },
+  {
+    "id": "145",
+    "name": "Вбудована індукційна панель із зонами Flex",
+    "category": "Техніка для кухні",
+    "price": 12100,
+    "priceFrom": 12000,
+    "priceTo": 12200,
+    "image": "https://imporaudioapi.bdca.pt/public/images/products/8606033883300_P.jpg",
+    "source": "https://www.imporaudio.com/produtos/69cb12da56dee440ed198d11"
+  },
+  {
+    "id": "146",
+    "name": "Кухонний комбайн кулінарний з нагрівом чаші",
+    "category": "Техніка для кухні",
+    "price": 12300,
+    "priceFrom": 12200,
+    "priceTo": 12400,
+    "image": "https://cdn.27.ua/sc--media--prod/default/59/1c/4f/591c4fc7-738b-485b-ada4-13b90157c0bf.jpg",
+    "source": "https://epicentrk.ua/ua/shop/mplc-kuhonnij-kombajn-ruhhy-z-pidigrivom-casi-ta-vagami-25729-1f0d69f3-09ac-6cfa-880f-b76ce71549ce.html"
+  },
+  {
+    "id": "153",
+    "name": "Духова шафа піролітична з очищенням",
+    "category": "Техніка для кухні",
+    "price": 13700,
+    "priceFrom": 13600,
+    "priceTo": 13800,
+    "image": "https://content2.rozetka.com.ua/goods/images/big/660667721.jpg",
+    "source": "https://bt.rozetka.com.ua/ua/589569814/p589569814/"
+  },
+  {
+    "id": "154",
+    "name": "Холодильник винний шафа на 32 пляшки",
+    "category": "Техніка для кухні",
+    "price": 13900,
+    "priceFrom": 13800,
+    "priceTo": 14000,
+    "image": "https://cdn.27.ua/sc--media--prod/default/4f/ee/86/4fee861d-a468-4be5-badc-c5947cf138d0.jpg",
+    "source": "https://epicentrk.ua/shop/mplc-holodil-nik-dla-vina-klarstein-vinamour-32-uno-na-36-plasok-z-derev-animi-policami-80-l-10041393-1f015f80-f0e6-64ce-85b4-ff0763e58420.html"
+  },
+  {
+    "id": "155",
+    "name": "Вбудований кавовий центр для кухні",
+    "category": "Кава та чай",
+    "price": 14100,
+    "priceFrom": 14000,
+    "priceTo": 14200,
+    "image": "https://content1.rozetka.com.ua/goods/images/big/568627209.jpg",
+    "source": "https://rozetka.com.ua/ua/391058928/p391058928/"
+  },
+  {
+    "id": "156",
+    "name": "Подвійний духовий шафа електричний",
+    "category": "Техніка для кухні",
+    "price": 14300,
+    "priceFrom": 14200,
+    "priceTo": 14400,
+    "image": "https://elba.com.sa/wp-content/uploads/2023/01/c70UFNsx8.png",
+    "source": "https://elba.com.sa/product/%D9%81%D8%B1%D9%86-%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A-90-911-800-x/?srsltid=AfmBOoqUax2dajxNzXCMDuRuD4cL4Z9gmvHJMiRBrB_-xW8WdzgAO02k"
+  },
+  {
+    "id": "158",
+    "name": "Морозильна камера No Frost 250 л",
+    "category": "Техніка для кухні",
+    "price": 14700,
+    "priceFrom": 14600,
+    "priceTo": 14800,
+    "image": "https://img.pccomponentes.com/articles/30/304345/2520-beko-rfne290l31xbn-congelador-vertical-no-frost-250l-a-acero-inoxidable-especificaciones.jpg",
+    "source": "https://www.pccomponentes.com/beko-rfne290l31xbn-congelador-vertical-no-frost-250l-f-acero-inoxidable"
+  },
+  {
+    "id": "159",
+    "name": "Кухонна витяжка острівного типу",
+    "category": "Техніка для кухні",
+    "price": 14900,
+    "priceFrom": 14800,
+    "priceTo": 15000,
+    "image": "https://content1.rozetka.com.ua/goods/images/big/601661059.jpg",
+    "source": "https://bt.rozetka.com.ua/ua/344415049/p344415049/"
+  },
+  {
+    "id": "160",
+    "name": "Холодильник Side-by-Side дводверний 450 л",
+    "category": "Техніка для кухні",
+    "price": 15100,
+    "priceFrom": 15000,
+    "priceTo": 15200,
+    "image": "https://ir.ozone.ru/s3/multimedia-1-u/c1000/8059062162.jpg",
+    "source": "https://www.ozon.ru/category/holodilniki-side-by-side/"
+  },
+  {
+    "id": "163",
+    "name": "Кухонна машина з вбудованими вагами та термоіндукцією",
+    "category": "Техніка для кухні",
+    "price": 15700,
+    "priceFrom": 15600,
+    "priceTo": 15800,
+    "image": "https://shop.tefal.ua/media/mf_webp/jpg/pub/media/catalog/product/k/u/kuhonna-mashina-tefal-1200vt-i-coach-touch-qb951838-foto-8_1.webp?auto=webp&fit=cover&format=pjpg&height=504&width=548",
+    "source": "https://shop.tefal.ua/kuhonna-mashina-tefal-i-coach-touch-qb951837.html?srsltid=AfmBOormeZJiZ9JEBqK2lMxCe9cxwxTI8CCepariQIhsbYUL4MWlMMhT"
+  },
+  {
+    "id": "164",
+    "name": "Комплект вбудованої техніки (духовка + варильна панель)",
+    "category": "Техніка для кухні",
+    "price": 15900,
+    "priceFrom": 15800,
+    "priceTo": 16000,
+    "image": "https://content2.rozetka.com.ua/goods/images/big/445695092.jpg",
+    "source": "https://bt.rozetka.com.ua/hansa-fccs68309/p437910866/"
+  },
+  {
+    "id": "165",
+    "name": "Посудомийна машина з автодозванням миючого засобу",
+    "category": "Техніка для кухні",
+    "price": 16100,
+    "priceFrom": 16000,
+    "priceTo": 16200,
+    "image": "https://www.hausdorf.ru/upload/thumb/catdogim/iblock/089/5dkop2da2u3m8a52kmrnlscfix4h4968/foto_vstraivaemaya_posudomoechnaya_mashina_miele_g_7710_sci_autodos_front.jpg",
+    "source": "https://www.hausdorf.ru/catalog/posudomoechnye-mashiny/miele/vstraivaemaya-posudomoechnaya-mashina-miele-g-7710-sci-autodos.html"
+  },
+  {
+    "id": "167",
+    "name": "Холодильник French Door з висувними ящиками",
+    "category": "Техніка для кухні",
+    "price": 16500,
+    "priceFrom": 16400,
+    "priceTo": 16600,
+    "image": "https://static-data2.manualslib.com/product-images/224/22357/2235645/raw.jpg",
+    "source": "https://www.manualslib.com/manual/2235645/Kuppersberg-Nfd-183.html"
+  },
+  {
+    "id": "169",
+    "name": "Кавомашина преміум з подвійним бойлером",
+    "category": "Кава та чай",
+    "price": 16900,
+    "priceFrom": 16800,
+    "priceTo": 17000,
+    "image": "https://static.wixstatic.com/media/9af1e6_1cda928581434020a533ac2b3de5f5c3~mv2.jpg/v1/fit/w_500%2Ch_500%2Cq_90/file.jpg",
+    "source": "https://www.lamarsacoffee.com/product-page/rocket-r-cinquantotto-espresso-machine?srsltid=AfmBOor908n7WLYYXACvFfdXnw6zcdNEuBgk30vbs0kWrLVz8qjZoU9u"
+  },
+  {
+    "id": "171",
+    "name": "Варильна поверхня з вбудованою витяжкою",
+    "category": "Техніка для кухні",
+    "price": 17300,
+    "priceFrom": 17200,
+    "priceTo": 17400,
+    "image": "https://www.merkur-static.si/media/catalog/product/cache/17486ffe9c6dbbe3779dec06069476c5/v/g/vgradna-plosca-z-napo-gorenje-geh6432bscwf-3557922k.jpg",
+    "source": "https://www.merkur.si/vgradna-plosca-z-napo-gorenje-geh6432bscwf/"
+  },
+  {
+    "id": "172",
+    "name": "Вбудований холодильник двохкамерний No Frost",
+    "category": "Техніка для кухні",
+    "price": 17500,
+    "priceFrom": 17400,
+    "priceTo": 17600,
+    "image": "https://assol.in.ua/image/cache/catalog/assol/90631/vbudovan-holodilniki-samsung-brb70f26c1f0ua-1-445x445.png",
+    "source": "https://assol.in.ua/90631-vstraivaemye-holodilniki-samsung-brb70f26c1f0ua/?srsltid=AfmBOooFxWdeyFKhgG3clIPAoZI3Ho-9a8X5Ri8WAeq1bDRzCxNmb0Q3"
+  },
+  {
+    "id": "175",
+    "name": "Винна шафа двозональна компресорна",
+    "category": "Техніка для кухні",
+    "price": 18100,
+    "priceFrom": 18000,
+    "priceTo": 18200,
+    "image": "https://www.weissgauff.ru/photos/zZAl9waWN0dXJlMjM0ODg0X2lkMTc1NDU2LmpwZyMqIyojKiM3MDAjKiMqIyojNzAwIyojKiMqI2dvb2RzIyojKiMqIzAjKiMqIyojM%3D%3D.jpg",
+    "source": "https://www.weissgauff.ru/catalog_887/vinnye_shkafy.html"
+  },
+  {
+    "id": "176",
+    "name": "Вбудований духовий шафа з мікрохвильовкою 2-в-1",
+    "category": "Техніка для кухні",
+    "price": 18300,
+    "priceFrom": 18200,
+    "priceTo": 18400,
+    "image": "https://www.weissgauff.ru/photos/zZil9waWN0dXJlMzEyNjcwX2lkMTYyNjEzLmpwZyMqIyojKiMxNjAwIyojKiMqIzE2MDAjKiMqIyojZ29vZHMjKiMqIyojMCMqIyojKMw.jpg",
+    "source": "https://www.weissgauff.ru/goods_162613/vstraivaemyj_kompaktnyj_duxovoj_shkaf_s_svch_weissgauff_oe_445_x.html"
+  },
+  {
+    "id": "177",
+    "name": "Індукційна поверхня з суцільною зоною нагріву",
+    "category": "Техніка для кухні",
+    "price": 18500,
+    "priceFrom": 18400,
+    "priceTo": 18600,
+    "image": "https://bilder.obi.hu/bb0e8c1b-bab8-442d-88a1-97623fc70752/prZZO/image.jpg",
+    "source": "https://www.obi.hu/indukcios-fozolapok/whirlpool-beepitheto-indukcios-fozolap-wbs2560ne/p/5347208"
+  },
+  {
+    "id": "180",
+    "name": "Холодильник Side-by-Side з диспенсером льоду",
+    "category": "Техніка для кухні",
+    "price": 19100,
+    "priceFrom": 19000,
+    "priceTo": 19200,
+    "image": "https://m.media-amazon.com/images/I/61GcysbZIAL._AC_.jpg",
+    "source": "https://bijlesmatch.nl/recipes/kuhlschrank-mit-eiswurfelspender-70-cm-breit.html"
+  },
+  {
+    "id": "181",
+    "name": "Кавомашина з двома контейнерами для зерен",
+    "category": "Кава та чай",
+    "price": 19300,
+    "priceFrom": 19200,
+    "priceTo": 19400,
+    "image": "https://media.4rgos.it/i/Argos/1489606_R_Z005A",
+    "source": "https://www.habitat.co.uk/product/1489606"
+  },
+  {
+    "id": "184",
+    "name": "Вбудований холодильник комбінований преміум",
+    "category": "Техніка для кухні",
+    "price": 19900,
+    "priceFrom": 19800,
+    "priceTo": 20000,
+    "image": "https://promenu.ua/c-storage/media/shop/b9/42/product-Vstraivaemiy-dvukhkamerniy-kholodilnik-Liebherr_b942d2eca998df6059a107b06b5dcdc2.jpg",
+    "source": "https://promenu.ua/vstraivaemiy-dvukhkamerniy-kholodilnik-liebherr-liv00874"
+  },
+  {
+    "id": "185",
+    "name": "Посудомийна машина з відкриванням дверей та сушкою Zeolith",
+    "category": "Техніка для кухні",
+    "price": 20100,
+    "priceFrom": 20000,
+    "priceTo": 20200,
+    "image": "https://ir.ozone.ru/s3/multimedia-1-1/9262489501.jpg",
+    "source": "https://www.ozon.ru/product/posudomoechnaya-mashina-vstraivaemaya-siemens-sn87tx02ce-60-sm-tseolitnaya-zeolith-sushka-2614322042/"
+  },
+  {
+    "id": "186",
+    "name": "Кухонний центр-плита з великою духовкою",
+    "category": "Техніка для кухні",
+    "price": 20300,
+    "priceFrom": 20200,
+    "priceTo": 20400,
+    "image": "https://files.foxtrot.com.ua/PhotoNew/img_0_150_3253_0_1_cb2n4A.jpg",
+    "source": "https://www.foxtrot.com.ua/uk/shop/plitiy-gorenje-gk6c5wf.html"
+  },
+  {
+    "id": "191",
+    "name": "Вбудована духова шафа з кольоровим TFT-дисплеєм",
+    "category": "Техніка для кухні",
+    "price": 21300,
+    "priceFrom": 21200,
+    "priceTo": 21400,
+    "image": "https://whirlpool-store.com.ua/9640-tm_large_default/dukhova-shafa-whirlpool-w11i-om14ms2h.jpg",
+    "source": "https://whirlpool-store.com.ua/ua/329-dukhova-shafa-whirlpool-w11i-om14ms2h.html?srsltid=AfmBOoq6nWdgRkXn6uJqvHqej4vUgVwKNz4llRuVXbFBHV7ZHzDkZAoM"
+  },
+  {
+    "id": "192",
+    "name": "Холодильник з прозорими дверима InstaView",
+    "category": "Техніка для кухні",
+    "price": 21500,
+    "priceFrom": 21400,
+    "priceTo": 21600,
+    "image": "https://files.foxtrot.com.ua/PhotoNew/img_0_142_6657_0_1_4mVM0n.jpg",
+    "source": "https://www.foxtrot.com.ua/uk/shop/holodilniki-lg-gc-q257cafv.html"
+  },
+  {
+    "id": "193",
+    "name": "Кавомашина суперавтомат з кольоровим сенсорним екраном",
+    "category": "Кава та чай",
+    "price": 21700,
+    "priceFrom": 21600,
+    "priceTo": 21800,
+    "image": "https://i.citrus.world/uploads/shop/1/7/1702907393-opt.webp",
+    "source": "https://www.ctrs.com.ua/ru/kofemashiny/avtomaticheskaya-kofemashina-dr-coffee-coffeebar-plus-734139.html"
+  },
+  {
+    "id": "195",
+    "name": "Винна шафа вбудована 50 пляшок",
+    "category": "Техніка для кухні",
+    "price": 22100,
+    "priceFrom": 22000,
+    "priceTo": 22200,
+    "image": "https://www.vinoteca.es/cdn/shop/files/vinoteca-50-botellas-vinobox-v50-gc-1t-black-encastrable-10.webp?v=1775306143&width=1800",
+    "source": "https://www.vinoteca.es/en/products/wine-cooler50-bottles-built-in-50-gc-1t-1"
+  },
+  {
+    "id": "196",
+    "name": "Кухонна машина преміальна з набором з 10 насадок",
+    "category": "Техніка для кухні",
+    "price": 22300,
+    "priceFrom": 22200,
+    "priceTo": 22400,
+    "image": "https://www.electro.pl/media/cache/gallery/product/3/921/273/334/pr1fud3m/images/42/4284784/Robot-kuchenny-planetarny-CONCEPT-RM7510-Element-Digi-1200W-z-maszynka-do-miesa-zestaw.jpg",
+    "source": "https://www.electro.pl/agd-male/do-kuchni/roboty-kuchenne/robot-kuchenny-planetarny-concept-rm7510-element-digi-1200w-z-maszynka-do-miesa"
+  },
+  {
+    "id": "197",
+    "name": "Вбудований холодильник Side-by-Side безморозильний",
+    "category": "Техніка для кухні",
+    "price": 22500,
+    "priceFrom": 22400,
+    "priceTo": 22600,
+    "image": "https://l-ukraine.com/files/resized/products/_ixrf5100_2.1800x1800w.jpg",
+    "source": "https://l-ukraine.com/ua/Vstraivaemye-Side-By-Side/liebherr-ixrf-5100.html"
+  },
+  {
+    "id": "201",
+    "name": "Духова шафа з відеокамерою та термощупом",
+    "category": "Техніка для кухні",
+    "price": 23300,
+    "priceFrom": 23200,
+    "priceTo": 23400,
+    "image": "https://www.hausdorf.ru/upload/thumb/catdm/iblock/3b7/douk41jj7mah5n49k6jdum2w972qja7t/dukhovoy_shkaf_bosch_hbg7764b1_1_2.jpg",
+    "source": "https://www.hausdorf.ru/catalog/dukhovye-shkafy/bosch/dukhovoy-shkaf-bosch-hbg7764b1.html"
+  },
+  {
+    "id": "202",
+    "name": "Вбудована кавомашина преміум із підключенням води",
+    "category": "Кава та чай",
+    "price": 23500,
+    "priceFrom": 23400,
+    "priceTo": 23600,
+    "image": "https://static-eu-data.manualslib.com/product-images/6cc/9116/miele-cva6805-kaffeemaschinen.jpg",
+    "source": "https://www.manualslib.de/manual/9116/Miele-Cva6805.html"
+  },
+  {
+    "id": "203",
+    "name": "Посудомийна машина професійна швидка",
+    "category": "Техніка для кухні",
+    "price": 23700,
+    "priceFrom": 23600,
+    "priceTo": 23800,
+    "image": "https://image.ceneostatic.pl/data/products/95443896/i-profichef-zmywarka-gastronomiczna-do-naczyn-pcz-02052.jpg",
+    "source": "https://www.ceneo.pl/95443896"
+  },
+  {
+    "id": "206",
+    "name": "Холодильник 4-дверний з генератором льоду крафтового",
+    "category": "Техніка для кухні",
+    "price": 24300,
+    "priceFrom": 24200,
+    "priceTo": 24400,
+    "image": "https://hisense-ua.com.ua/wa-data/public/shop/products/57/18/1857/images/6338/6338.518x0.png",
+    "source": "https://hisense-ua.com.ua/dvokamerniy-kholodilnik-hisense-rq7p522stfe/"
+  },
+  {
+    "id": "208",
+    "name": "Морозильна шафа великого об'єму No Frost 350 л",
+    "category": "Техніка для кухні",
+    "price": 24700,
+    "priceFrom": 24600,
+    "priceTo": 24800,
+    "image": "https://resources.cdn-kaspi.kz/img/m/p/p40/p96/135361307.jpg?format=gallery-large",
+    "source": "https://kaspi.kz/shop/p/aucma-vertikal-nyi-morozil-nik-350w-350-l-belyi-147580762/"
+  },
+  {
+    "id": "209",
+    "name": "Духова шафа комбінована з пароконвектоматом",
+    "category": "Техніка для кухні",
+    "price": 24900,
+    "priceFrom": 24800,
+    "priceTo": 25000,
+    "image": "https://hkele.com.hk/image/cache/product/BCS547ORAW-1-800x800.jpg",
+    "source": "https://hkele.com.hk/en/BCS547ORAW?srsltid=AfmBOopKmFP-JegkcIcE4JRPUtoUqZZWsA94YxRSbXIfX-sLGJ87y-yZ"
+  },
+  {
+    "id": "210",
+    "name": "Комплект вбудованої техніки 3-в-1 (духовка, поверхня, витяжка)",
+    "category": "Техніка для кухні",
+    "price": 25100,
+    "priceFrom": 25000,
+    "priceTo": 25200,
+    "image": "https://cdn.comfy.ua/media/catalog/product/cache/5/image/600x/9df78eab33525d08d6e5fb8d27136e95/o/m/omk58hu1b_gos_6415_nb1_akr750gk.jpg",
+    "source": "https://comfy.ua/ua/komplekt-tehniki-whirlpool-duhova-shafa-varil-na-poverhnja-vitjazhka-vbudovana-whirlpool-omk58hu1b-gos-6415-nb1-akr750gk.html"
+  },
+  {
+    "id": "213",
+    "name": "Кавовий центр для дому з налаштуванням профілів тиску",
+    "category": "Кава та чай",
+    "price": 25700,
+    "priceFrom": 25600,
+    "priceTo": 25800,
+    "image": "https://avatars.mds.yandex.net/get-mpic/16396243/2a0000019aa5b8dd0109b7613e071ea52dac/orig",
+    "source": "https://market.yandex.ru/card/kofestantsiya-gourmet-fcm-005/4770310989"
+  },
+  {
+    "id": "214",
+    "name": "Вбудований холодильник преміум високий 2 метри",
+    "category": "Техніка для кухні",
+    "price": 25900,
+    "priceFrom": 25800,
+    "priceTo": 26000,
+    "image": "https://www.weissgauff.ru/photos/zZzl9waWN0dXJlNDAzNzJfaWQxNjc4ODcuanBnIyojKiMqIzE2MDAjKiMqIyojMTYwMCMqIyojKiNnb29kcyMqIyojKiMwIyojKiMqIA%3D.jpg",
+    "source": "https://www.weissgauff.ru/goods_167887/vstraivaemyj_xolodil_nik_s_invertorom_weissgauff_wrki_2000_total_nofrost_inverter_premium_ecofresh_inox.html"
+  },
+  {
+    "id": "216",
+    "name": "Вбудована вакуумна шафа + паровий духовий шафа",
+    "category": "Техніка для кухні",
+    "price": 26300,
+    "priceFrom": 26200,
+    "priceTo": 26400,
+    "image": "https://hkele.com.hk/image/cache/product/DWR2054_IN2-800x800.jpg",
+    "source": "https://hkele.com.hk/DWR-2504SV"
+  },
+  {
+    "id": "217",
+    "name": "Холодильник Side-by-Side з вбудованим смарт-екраном",
+    "category": "Техніка для кухні",
+    "price": 26500,
+    "priceFrom": 26400,
+    "priceTo": 26600,
+    "image": "https://static.fnac-static.com/multimedia/Images/FR/MDM/02/36/ac/28063234/3756-1/tsp20251023154018/Refrigerateur-americain-Samsung-RS90F66BEF-Bespoke-AI-Family-Hub.jpg",
+    "source": "https://www.fr.fnac.ch/Refrigerateur-americain-Samsung-RS90F66BEF-Bespoke-AI-Family-Hub/a21471933"
+  },
+  {
+    "id": "219",
+    "name": "Дизайнерська кухонна острівна витяжка-люстра",
+    "category": "Техніка для кухні",
+    "price": 26900,
+    "priceFrom": 26800,
+    "priceTo": 27000,
+    "image": "https://content.rozetka.com.ua/goods/images/big/674738281.jpg",
+    "source": "https://bt.rozetka.com.ua/ua/609735287/p609735287/"
+  },
+  {
+    "id": "221",
+    "name": "Винна шафа трьохзональна компресорна",
+    "category": "Техніка для кухні",
+    "price": 27300,
+    "priceFrom": 27200,
+    "priceTo": 27400,
+    "image": "https://avatars.mds.yandex.net/get-mpic/11858961/2a0000018d1cfb0a96edb3d4597eb385a6b0/9",
+    "source": "https://boxberry.ru/market/product/vstraivaemyy-vinnyy-shkaf-na-160-butylok-meyvel-mv160-kst2-stalnoy-2426070815/"
+  },
+  {
+    "id": "222",
+    "name": "Індукційна поверхня з вбудованою витяжкою преміум",
+    "category": "Техніка для кухні",
+    "price": 27500,
+    "priceFrom": 27400,
+    "priceTo": 27600,
+    "image": "https://my-korting.ru/image/cache/catalog/111/%D0%B8%D0%BD%D1%84%D0%BE%D0%B3%D1%80%D0%B0%D1%84/ChatGPT%20Image%2024%20%D0%B0%D0%BF%D1%80.%202026%20%D0%B3.%2C%2016_41_14-1000x1000.jpg",
+    "source": "https://my-korting.ru/bytovaya-tehnika/varochnye-paneli/varochnaya-poverhnost-korting-hibh-68980-nb"
+  },
+  {
+    "id": "223",
+    "name": "Кавомашина автоматична з керамічними жорнами та 20 напоями",
+    "category": "Кава та чай",
+    "price": 27700,
+    "priceFrom": 27600,
+    "priceTo": 27800,
+    "image": "https://content2.rozetka.com.ua/goods/images/big/665139172.jpg",
+    "source": "https://rozetka.com.ua/ua/595945600/p595945600/"
+  },
+  {
+    "id": "226",
+    "name": "Вбудований холодильник Side-by-Side з подвійним компресором",
+    "category": "Техніка для кухні",
+    "price": 28300,
+    "priceFrom": 28200,
+    "priceTo": 28400,
+    "image": "https://api.liebherr.com.ua/c-storage/media/shop/16/16/product-Vstraivaemiy-kholodilnik-Side-by-Side-Liebherr-IXRFA-5175-22-Peak_1616b003d94084ba9a346b65f0b9bc81.jpg",
+    "source": "https://liebherr.com.ua/product/Side-by-side-kholodilnik-Liebherr-SIFNAe-5188-IRBAd-5190-LIV01015"
+  },
+  {
+    "id": "228",
+    "name": "Вбудована духова шафа з автоматичним відкриттям та парою",
+    "category": "Техніка для кухні",
+    "price": 28700,
+    "priceFrom": 28600,
+    "priceTo": 28800,
+    "image": "https://www.tehnox.si/image/cache/catalog/slike/avtera/catalog/xml/media/160634-2-800x800.jpg",
+    "source": "https://www.tehnox.si/avt160634-vgradna-pecica-electrolux-eoc8p39wz-piroliza-wifi-parna-25.html"
+  },
+  {
+    "id": "230",
+    "name": "Комплект преміальної вбудованої техніки для кухні",
+    "category": "Техніка для кухні",
+    "price": 29100,
+    "priceFrom": 29000,
+    "priceTo": 29200,
+    "image": "https://content.rozetka.com.ua/goods/images/big/514315540.png",
+    "source": "https://bt.rozetka.com.ua/480632544/p480632544/"
+  },
+  {
+    "id": "231",
+    "name": "Кавовий центр суперавтомат з підключенням смартфона",
+    "category": "Кава та чай",
+    "price": 29300,
+    "priceFrom": 29200,
+    "priceTo": 29400,
+    "image": "https://m.coffeeok.com.ua/media/catalog/product/7/5/7563249.jpg",
+    "source": "https://coffeeok.com.ua/ua/product/kofemashina-melitta-caffeo-barista-ts-smart-black.html"
+  },
+  {
+    "id": "234",
+    "name": "Преміальний холодильний комплекс Side-by-Side",
+    "category": "Техніка для кухні",
+    "price": 29900,
+    "priceFrom": 29800,
+    "priceTo": 29999,
+    "image": "https://assets-cdn.liebherr.com/assets/api/15588a78-ac31-4f3c-a6e4-1a1775c49ce5/Web/",
+    "source": "https://www.liebherr.com/de-de/gefrier-kuehlschraenke/serien-standgeraete-2451733"
+  }
 ]

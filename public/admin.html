@@ -11,7 +11,7 @@
 </head>
 <body>
   <header class="top"><div class="shell top-inner"><a class="brand" href="/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span> НА СВОЄМУ</a></div></header>
-  <main class="shell utility">
+  <main class="shell utility admin-utility">
     <section class="utility-card" aria-labelledby="admin-title">
       <h1 id="admin-title">Панель заявок</h1>
       <form id="login" hidden>
@@ -20,8 +20,41 @@
       </form>
       <div class="utility-actions" id="admin-actions" hidden><button class="button" id="reload">Оновити</button><button class="button" id="logout">Вийти</button></div>
       <p id="admin-status" role="status" class="muted">Завантаження…</p>
+      <nav class="utility-actions" id="admin-views" aria-label="Розділи панелі" hidden>
+        <button class="filter" type="button" id="show-orders" aria-pressed="true">Замовлення</button>
+        <button class="filter" type="button" id="show-statement" aria-pressed="false">Банківська виписка</button>
+      </nav>
       <div id="requests"></div>
+      <section id="statement-panel" aria-label="Банківська виписка" hidden>
+        <p id="statement-status" class="muted" role="status"></p>
+        <div id="statement-filters" class="statement-filters" hidden>
+          <label>Пошук операцій<input type="search" id="statement-search" placeholder="Дата, сума, платник, артикул"></label>
+          <label>Показати<select id="statement-filter">
+            <option value="all">Усі операції</option><option value="credit">Надходження</option><option value="debit">Списання</option>
+            <option value="potential">Можливі збіги за сумою</option><option value="linked">Звірено вручну</option>
+            <option value="unmatched">Надходження без збігів</option>
+          </select></label>
+        </div>
+        <p class="muted" id="statement-guide" hidden>Ціни каталогу підказують можливі збіги. Використовуйте склад замовлення або інше підтвердження, щоб звірити операцію вручну.</p>
+        <p id="statement-count" class="muted" role="status"></p>
+        <div id="statement-rows"></div>
+        <div class="utility-actions statement-pages" id="statement-pages" hidden>
+          <button type="button" class="button" id="statement-prev">Назад</button>
+          <button type="button" class="button" id="statement-next">Далі</button>
+        </div>
+      </section>
     </section>
   </main>
+  <dialog id="statement-link" class="statement-dialog" aria-labelledby="statement-link-title">
+    <div class="drawer-head"><h2 id="statement-link-title">Звірити операцію</h2><button class="close" id="close-statement-link" type="button" aria-label="Закрити">×</button></div>
+    <form class="utility-card" id="statement-link-form">
+      <p class="muted" id="statement-link-operation"></p>
+      <label>Знайти товар<input type="search" id="statement-product-search" placeholder="Назва або артикул"></label>
+      <fieldset><legend>Товари</legend><div class="statement-products" id="statement-products"></div></fieldset>
+      <label>Джерело звірки<textarea name="evidence" minlength="5" maxlength="250" rows="2" placeholder="Номер замовлення, накладної або інше підтвердження"></textarea></label>
+      <div class="utility-actions"><button class="button primary" type="submit">Зберегти</button><button class="button" id="unlink-statement" type="button" hidden>Прибрати зв’язок</button></div>
+      <p class="notice" id="statement-link-error" role="alert"></p>
+    </form>
+  </dialog>
 </body>
 </html>

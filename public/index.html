@@ -25,15 +25,14 @@
   <main>
     <section class="hero shell" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <p class="hero-kicker"><span aria-hidden="true"></span> Світло · текстиль · кераміка</p>
+        <p class="hero-kicker"><span aria-hidden="true"></span> Посуд · приладдя · техніка</p>
         <h1 id="hero-title">Дім на<br>своєму<br>місці<span>.</span></h1>
-        <p class="hero-text">Від горнятка на кухні до лампи біля ліжка. Речі, якими хочеться користуватися щодня.</p>
+        <p class="hero-text">Посуд для улюблених страв, усе для кави та речі, з якими зручно готувати щодня.</p>
         <a class="button primary hero-button" href="#catalog">До каталогу <span aria-hidden="true">＋</span></a>
         <div class="hero-edging" aria-hidden="true"></div>
       </div>
       <figure class="hero-photo">
         <img src="/assets/hero.webp" width="1266" height="1024" alt="Синя полиця з лампою, рушниками, керамікою та кошиком" fetchpriority="high">
-        <figcaption><button class="photo-caption" type="button" data-detail="svitlo"><span class="caption-icon" aria-hidden="true">✳</span> Лампа «Тиша»</button></figcaption>
       </figure>
     </section>
     <section class="catalog" id="catalog" aria-labelledby="catalog-title">
@@ -48,6 +47,7 @@
         </div>
         <p class="catalog-status" id="catalog-status" role="status">Завантажуємо добірку…</p>
         <div class="grid" id="products"></div>
+        <div class="more-products"><button class="button" id="more-products" type="button" hidden>Показати ще</button></div>
       </div>
     </section>
     <section class="delivery shell" id="delivery" aria-labelledby="delivery-title">
@@ -60,7 +60,7 @@
       </div>
     </section>
   </main>
-  <footer class="foot"><div class="shell foot-inner"><a class="brand" href="/">НА СВОЄМУ</a><p>Ілюстративна добірка. Наявність, вигляд і ціни уточнюємо перед підтвердженням.</p><a href="#catalog">До каталогу</a></div></footer>
+  <footer class="foot"><div class="shell foot-inner"><a class="brand" href="/">НА СВОЄМУ</a><p>Зображення товарів ілюстративні. Наявність і комплектацію уточнюємо перед підтвердженням.</p><a href="#catalog">До каталогу</a></div></footer>
   <dialog id="product-dialog" class="product-dialog" aria-labelledby="detail-title">
     <button class="close" type="button" data-close aria-label="Закрити">×</button>
     <div id="product-detail"></div>
