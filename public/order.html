@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Ваша заявка · НА СВОЄМУ</title>
+  <link rel="icon" href="/assets/mark.webp" type="image/webp">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/order.js" type="module"></script>
+</head>
+<body>
+  <header class="top"><div class="shell top-inner"><a class="brand" href="/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span> НА СВОЄМУ</a></div></header>
+  <main class="shell utility">
+    <section class="utility-card" aria-labelledby="receipt-title">
+      <h1 id="receipt-title">Ваша заявка</h1>
+      <p role="status" id="receipt-status">Завантажуємо заявку…</p>
+      <div id="receipt" hidden></div>
+      <div class="utility-actions"><button class="button primary" id="copy-link" hidden>Копіювати посилання</button><button class="button" id="refresh" hidden>Оновити статус</button><a class="button" href="/#catalog">До каталогу</a></div>
+      <p id="copy-status" role="status" class="muted"></p>
+    </section>
+  </main>
+</body>
+</html>

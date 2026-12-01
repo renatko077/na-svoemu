@@ -1,0 +1,11 @@
+{
+  "name": "na-svoiemu",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env.local server.js",
+    "check": "node --check server.js && node --check public/common.js && node --check public/shop.js && node --check public/order.js && node --check public/admin.js"
+  }
+}

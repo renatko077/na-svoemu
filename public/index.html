@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="НА СВОЄМУ — речі для дому, від кухні до полиці біля ліжка.">
+  <meta name="theme-color" content="#f1f0eb">
+  <title>НА СВОЄМУ — речі для дому</title>
+  <link rel="icon" href="/assets/mark.webp" type="image/webp">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/shop.js" type="module"></script>
+</head>
+<body>
+  <a class="skip" href="#catalog">Перейти до каталогу</a>
+  <header class="top">
+    <div class="shell top-inner">
+      <a class="brand" href="/" aria-label="На своєму, головна"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>НА СВОЄМУ<span class="brand-sub">речі для дому</span></span></a>
+      <nav class="main-nav" aria-label="Навігація"><a href="#catalog">Каталог</a><a href="#delivery">Доставка й оплата</a></nav>
+      <div class="top-actions">
+        <button id="open-favorites" class="icon-btn favorites-toggle" type="button" aria-label="Обране" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.7a5.4 5.4 0 0 0-7.6 0L12 5.9l-1.2-1.2a5.4 5.4 0 0 0-7.6 7.6L12 21l8.8-8.7a5.4 5.4 0 0 0 0-7.6Z"/></svg></button>
+        <button id="open-cart" class="bag" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l2 13H3L5 8Zm4 1V6a3 3 0 0 1 6 0v3"/></svg><span class="bag-label">Кошик</span><span id="cart-count">0</span></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="hero-kicker"><span aria-hidden="true"></span> Світло · текстиль · кераміка</p>
+        <h1 id="hero-title">Дім на<br>своєму<br>місці<span>.</span></h1>
+        <p class="hero-text">Від горнятка на кухні до лампи біля ліжка. Речі, якими хочеться користуватися щодня.</p>
+        <a class="button primary hero-button" href="#catalog">До каталогу <span aria-hidden="true">＋</span></a>
+        <div class="hero-edging" aria-hidden="true"></div>
+      </div>
+      <figure class="hero-photo">
+        <img src="/assets/hero.webp" width="1266" height="1024" alt="Синя полиця з лампою, рушниками, керамікою та кошиком" fetchpriority="high">
+        <figcaption><button class="photo-caption" type="button" data-detail="svitlo"><span class="caption-icon" aria-hidden="true">✳</span> Лампа «Тиша»</button></figcaption>
+      </figure>
+    </section>
+    <section class="catalog" id="catalog" aria-labelledby="catalog-title">
+      <div class="shell">
+        <div class="section-heading">
+          <h2 id="catalog-title">На полицях<span>.</span></h2>
+          <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.4"/><path d="m16 16 4 4"/></svg><input id="search" type="search" placeholder="Знайти річ" aria-label="Пошук у каталозі"></label>
+        </div>
+        <div class="catalog-controls">
+          <div class="filters" id="filters" aria-label="Категорії"></div>
+          <label class="sort"><span class="sr-only">Сортувати товари</span><select id="sort"><option value="default">За добіркою</option><option value="asc">Спочатку дешевші</option><option value="desc">Спочатку дорожчі</option></select></label>
+        </div>
+        <p class="catalog-status" id="catalog-status" role="status">Завантажуємо добірку…</p>
+        <div class="grid" id="products"></div>
+      </div>
+    </section>
+    <section class="delivery shell" id="delivery" aria-labelledby="delivery-title">
+      <div class="delivery-sign" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div class="delivery-copy">
+        <h2 id="delivery-title">Доставка й оплата</h2>
+        <details open><summary>Як оформити заявку?</summary><p>Додайте речі до кошика й залиште контакти. Ми уточнимо наявність, вартість та деталі відправлення. Збережіть посилання на заявку, щоб стежити за її статусом.</p></details>
+        <details><summary>Куди відправляєте?</summary><p>На відділення або поштомат Нової пошти в Україні. Вартість доставки уточнюємо перед підтвердженням.</p></details>
+        <details><summary>Коли можна оплатити?</summary><p>Реквізити з’являться за посиланням на заявку після підтвердження продавцем. Отримання переказу підтверджує продавець.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer class="foot"><div class="shell foot-inner"><a class="brand" href="/">НА СВОЄМУ</a><p>Ілюстративна добірка. Наявність, вигляд і ціни уточнюємо перед підтвердженням.</p><a href="#catalog">До каталогу</a></div></footer>
+  <dialog id="product-dialog" class="product-dialog" aria-labelledby="detail-title">
+    <button class="close" type="button" data-close aria-label="Закрити">×</button>
+    <div id="product-detail"></div>
+  </dialog>
+  <dialog id="cart-dialog" class="cart-dialog" aria-labelledby="cart-title">
+    <div class="drawer-head"><h2 id="cart-title">Кошик</h2><button class="close" type="button" data-close aria-label="Закрити">×</button></div>
+    <div id="cart-content" class="drawer-content"></div>
+    <form id="checkout" class="checkout" hidden>
+      <fieldset id="checkout-fields">
+        <legend>Дані для заявки</legend>
+        <label>Ім’я й прізвище<input name="name" minlength="2" maxlength="80" autocomplete="name" required></label>
+        <label>Телефон<input name="phone" type="tel" minlength="9" maxlength="24" autocomplete="tel" placeholder="+380" required></label>
+        <label>Місто<input name="city" minlength="2" maxlength="90" autocomplete="address-level2" required></label>
+        <label>Відділення або поштомат Нової пошти<input name="branch" maxlength="150" required></label>
+        <p class="muted">Використаємо контактні дані для опрацювання цієї заявки.</p>
+        <button class="button primary" type="submit">Надіслати заявку</button>
+      </fieldset>
+      <p class="notice" id="checkout-error" role="alert" hidden></p>
+    </form>
+  </dialog>
+  <div id="toast" class="toast" role="status" hidden></div>
+</body>
+</html>

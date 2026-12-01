@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Панель заявок · НА СВОЄМУ</title>
+  <link rel="icon" href="/assets/mark.webp" type="image/webp">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/admin.js" type="module"></script>
+</head>
+<body>
+  <header class="top"><div class="shell top-inner"><a class="brand" href="/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span> НА СВОЄМУ</a></div></header>
+  <main class="shell utility">
+    <section class="utility-card" aria-labelledby="admin-title">
+      <h1 id="admin-title">Панель заявок</h1>
+      <form id="login" hidden>
+        <label>Пароль<input name="password" type="password" autocomplete="current-password" required></label>
+        <button class="button primary" type="submit">Увійти</button>
+      </form>
+      <div class="utility-actions" id="admin-actions" hidden><button class="button" id="reload">Оновити</button><button class="button" id="logout">Вийти</button></div>
+      <p id="admin-status" role="status" class="muted">Завантаження…</p>
+      <div id="requests"></div>
+    </section>
+  </main>
+</body>
+</html>
