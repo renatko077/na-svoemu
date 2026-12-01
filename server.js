@@ -11,6 +11,7 @@ const products = new Map(catalog.map(product => [product.id, product]));
 const imageSources = [...new Set(catalog.map(product => new URL(product.image).origin))];
 const dataDir = process.env.DATA_DIR || process.env.RAILWAY_VOLUME_MOUNT_PATH || join(root, 'runtime');
 const password = process.env.ADMIN_PASSWORD || '';
+const minimumPasswordLength = 8;
 const paymentCard = (process.env.PAYMENT_CARD || '').replace(/[ -]/g, '');
 const statementKey = process.env.STATEMENT_KEY || '';
 const configuredCard = /^\d{16}$/.test(paymentCard) ? paymentCard.match(/.{4}/g).join(' ') : null;
@@ -95,7 +96,7 @@ function signature(value) {
 }
 
 function isAdmin(req) {
-  if (password.length < 16) return false;
+  if (password.length < minimumPasswordLength) return false;
   const cookie = (req.headers.cookie || '').split('; ').find(part => part.startsWith('ns_session='));
   const [expires, nonce, mac] = (cookie?.slice(11) || '').split('.');
   return /^\d{13}$/.test(expires) && Number(expires) > Date.now() && Boolean(nonce && mac && equal(signature(`${expires}.${nonce}`), mac));
@@ -196,7 +197,8 @@ async function createOrder(req, res) {
 async function admin(req, res, pathname) {
   if (pathname === '/api/admin/session' && req.method === 'POST') {
     if (limited(req, 'login', 8, 15 * 60_000)) throw invalid('Забагато спроб. Спробуйте пізніше.', 429);
-    if (password.length < 16) throw invalid('Панель ще не налаштована.', 503);
+    if (!password) throw invalid('Панель ще не налаштована. Додайте ADMIN_PASSWORD у Railway.', 503);
+    if (password.length < minimumPasswordLength) throw invalid(`Пароль у Railway має містити щонайменше ${minimumPasswordLength} символів.`, 503);
     const data = await body(req);
     if (typeof data.password !== 'string' || !equal(data.password, password)) throw invalid('Невірний пароль.', 401);
     const value = `${Date.now() + 28_800_000}.${randomBytes(16).toString('hex')}`;
